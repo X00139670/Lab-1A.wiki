@@ -11,10 +11,10 @@ It is fact that it will not be possible to eliminate all defects from the softwa
 
 Objective of defect Prevention process are:
 
-1.Identify and analyze the causes of defect, so that we reduce the occurrence of defect.
-2.Reduction in number of defect category.
-3.Reduce most frequent type of defects such as “not following coding guidelines” or Ambiguity within requirement and 4.specification.
-5.Reduction in the extent of defect escapes between the test phase and the release.
-6.Establish practice within projects to identify defects early in the process.
-7.Set goals for improving critical processes with team-level accountability.
-8.It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for 9.quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and 10.identified the defects.
+*1.Identify and analyze the causes of defect, so that we reduce the occurrence of defect.
+*2.Reduction in number of defect category.
+*3.Reduce most frequent type of defects such as “not following coding guidelines” or Ambiguity within requirement and *4.specification.
+*5.Reduction in the extent of defect escapes between the test phase and the release.
+*6.Establish practice within projects to identify defects early in the process.
+*7.Set goals for improving critical processes with team-level accountability.
+*8.It is practically impossible to prevent the defects in the software. So testers and developers should collaborate for *9.quick detection of defects and minimize the risk. They should assess the critical risk associated with the system and *10.identified the defects.
